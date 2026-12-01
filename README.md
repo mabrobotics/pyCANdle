@@ -1,3 +1,8 @@
+# DEPRECATED
+This project uses deprecated candlelib implementation, and is no longer supported. 
+Support for MD, CANdle and PDS (together with their python bindings) has been re-implemented in [CANdle-SDK](https://github.com/mabrobotics/CANdle-SDK) which is in active development.
+This repository is left for reference only.
+
 # MD80 Python driver
 This Python package can be used to configure and control MD80-based actuators using MAB's communication dongle (CANdle or CANdle HAT). The package is a wrapper around the C++ library - with simple python examples there won’t be any noticeable performance decrease compared to plain C++, however for real-time applications we advise using C++ libraries directly. 
 
